@@ -136,6 +136,20 @@ function App() {
             <a className="text-link" href="#about">Meet the thinking behind it <ArrowUpRight size={17}/></a>
           </div>
         </div>
+        <div className="brand-image-strip" aria-label="Creative work and brand imagery">
+          <figure className="brand-image brand-image-wide">
+            <img src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=1500&q=85" alt="Creative studio workspace with warm natural light" loading="lazy" />
+            <figcaption>IDEAS TAKE SHAPE.</figcaption>
+          </figure>
+          <figure className="brand-image brand-image-tall">
+            <img src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=1000&q=85" alt="Creative team collaborating around a table" loading="lazy" />
+            <figcaption>PEOPLE MAKE THE BRAND.</figcaption>
+          </figure>
+          <figure className="brand-image brand-image-product">
+            <img src="https://images.unsplash.com/photo-1558655146-9f40138edfeb?auto=format&fit=crop&w=1000&q=85" alt="Colourful graphic design and brand identity work" loading="lazy" />
+            <figcaption>MAKE IT MEMORABLE.</figcaption>
+          </figure>
+        </div>
         <div className="marquee" aria-label="Build with intention, grow with purpose">
           <div className="marquee-track"><span>BUILD WITH INTENTION</span><i>✳</i><span>GROW WITH PURPOSE</span><i>✳</i><span>MAKE IT MATTER</span><i>✳</i><span>BUILD WITH INTENTION</span><i>✳</i></div>
         </div>
