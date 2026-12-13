@@ -206,7 +206,7 @@ function App() {
             <p>From your first product upload to a fully connected store, we help bring the moving parts together. Clear listings. Smooth checkout. Better customer journeys. Practical support after launch.</p>
             <a className="button button-light" href="#contact">Let's build your store <ArrowUpRight size={17}/></a>
           </div>
-          <div className="ecom-visual reveal"><CommerceScene /></div><div className="ecom-board reveal">
+          <div className="ecom-showcase"><div className="ecom-visual reveal"><CommerceScene /></div><div className="ecom-board reveal">
             <div className="board-top"><span>THE ONLINE SELLING TOOLKIT</span><span>01 — 05</span></div>
             <div className="board-item"><span className="board-num">01</span><div><b>Storefront</b><small>A distinctive shop built around your brand.</small></div><PanelsTopLeft/></div>
             <div className="board-item"><span className="board-num">02</span><div><b>Products & listings</b><small>Product uploads, variants, descriptions and catalogue organisation.</small></div><ShoppingBag/></div>
@@ -214,7 +214,7 @@ function App() {
             <div className="board-item"><span className="board-num">04</span><div><b>Orders & fulfilment</b><small>Workflows that help orders move from checkout to customer.</small></div><Compass/></div>
             <div className="board-item"><span className="board-num">05</span><div><b>Ongoing growth</b><small>Store support, improvements and sales optimisation.</small></div><MoveUpRight/></div>
             <div className="board-foot"><span>BUILT TO WORK HARDER.</span><span>✳</span></div>
-          </div>
+          </div></div>
         </div>
       </section>
 
