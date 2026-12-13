@@ -1,6 +1,5 @@
 import React, { useEffect, useRef, useState } from 'react';
 import gsap from 'gsap';
-import CommerceScene from './components/CommerceScene.jsx';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import {
   ArrowDownRight, ArrowRight, ArrowUpRight, Asterisk, Check,
@@ -183,6 +182,29 @@ function App() {
             const Icon = service.icon;
             return <article className={`service-card service-${service.tone} ${service.featured ? 'service-featured' : ''}`} key={service.number}>
               <div className="service-top"><span>{service.number} / 04</span><Icon size={23} strokeWidth={1.7}/></div>
+              <div className={`service-visual service-visual-${service.number}`}>
+                <img
+                  src={({
+                    '01': 'https://images.unsplash.com/photo-1558655146-9f40138edfeb?auto=format&fit=crop&w=1200&q=88',
+                    '02': 'https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=1200&q=88',
+                    '03': 'https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1200&q=88',
+                    '04': 'https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=1200&q=88'
+                  })[service.number]}
+                  alt={({
+                    '01': 'Colourful brand identity and graphic design work',
+                    '02': 'Fashion campaign imagery for an online retail brand',
+                    '03': 'Digital product interface and collaborative technology work',
+                    '04': 'Immersive video game world and interactive experience'
+                  })[service.number]}
+                  loading="lazy"
+                />
+                <span className="service-visual-caption">{({
+                  '01': 'IDENTITY / DIRECTION',
+                  '02': 'STOREFRONT / COMMERCE',
+                  '03': 'PRODUCT / EXPERIENCE',
+                  '04': 'PLAY / PARTICIPATION'
+                })[service.number]}</span>
+              </div>
               <div className="service-content">
                 <span className="service-tag">{service.tag}</span>
                 <h3>{service.title.split('\n').map((line, i) => <span key={i}>{line}</span>)}</h3>
