@@ -53,3 +53,27 @@
 .brand-image-product img{min-height:320px}
 .brand-image figcaption{position:absolute;left:18px;bottom:17px;color:#fff;font-size:9px;font-weight:700;letter-spacing:.14em;text-shadow:0 1px 12px rgba(0,0,0,.5)}
 @media(max-width:700px){.brand-image-strip{grid-template-columns:1fr 1fr;gap:10px;padding-bottom:62px}.brand-image-wide{grid-column:1/-1;min-height:250px}.brand-image-wide img{min-height:250px}.brand-image-tall,.brand-image-product{margin-top:0;min-height:210px}.brand-image-tall img,.brand-image-product img{min-height:210px}}
+
+
+/* Bespoke motion and dimensional commerce showcase */
+.site-header{position:sticky;top:0}
+.hero{isolation:isolate}
+.hero-line-art{position:absolute;z-index:1;left:8%;right:8%;bottom:4%;height:25%;opacity:.5;pointer-events:none}
+.hero-line-art svg{width:100%;height:100%;overflow:visible}
+.hero-draw-path{fill:none;stroke:rgba(217,243,106,.82);stroke-width:1.4;stroke-linecap:round;stroke-dasharray:1200;stroke-dashoffset:1200}
+.hero-draw-path-two{stroke:rgba(255,139,105,.7);stroke-width:1}
+.hero-draw-orb{fill:var(--lime);stroke:rgba(255,255,255,.7);stroke-width:2;transform-box:fill-box;transform-origin:center}
+.hero-draw-star{fill:var(--orange);transform-box:fill-box;transform-origin:center}
+.hero-main{z-index:3}
+.ecom-grid{grid-template-columns:.9fr 1.1fr}
+.ecom-visual{position:relative;min-height:470px;display:flex;align-items:center;justify-content:center}
+.commerce-scene{width:100%;height:470px;position:relative;isolation:isolate}
+.commerce-scene canvas{display:block;width:100%;height:100%}
+.scene-label,.scene-caption{position:absolute;z-index:2;font-size:8px;font-weight:700;letter-spacing:.16em;color:rgba(255,255,255,.7);pointer-events:none}
+.scene-label{top:15px;left:10px}
+.scene-caption{bottom:13px;right:10px;color:var(--lime)}
+.scene-fallback{background:radial-gradient(ellipse at center,rgba(217,243,106,.2),transparent 65%)}
+.ecom-board{position:relative;z-index:2}
+@media(max-width:900px){.ecom-grid{grid-template-columns:1fr 1fr;gap:4vw}.commerce-scene{height:390px}}
+@media(max-width:680px){.hero-line-art{left:0;right:0;bottom:2%;height:17%;opacity:.35}.ecom-grid{grid-template-columns:1fr}.ecom-visual{min-height:330px;margin:0 -5vw}.commerce-scene{height:340px}.scene-label{left:6vw}.scene-caption{right:6vw}}
+@media(prefers-reduced-motion:reduce){.hero-draw-path{stroke-dashoffset:0}}
