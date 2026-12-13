@@ -52,7 +52,8 @@ function Wordmark({ light = false }) {
 }
 
 function App() {
-  const [menuOpen, setMenuOpen] = useState(false);\n  const [score, setScore] = useState(0);
+  const [menuOpen, setMenuOpen] = useState(false);
+  const [score, setScore] = useState(0);
   const heroRef = useRef(null);
   const titleRef = useRef(null);
 
