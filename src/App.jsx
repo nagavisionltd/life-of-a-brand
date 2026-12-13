@@ -76,6 +76,18 @@ function App() {
           scrollTrigger: { trigger: el, start: 'top 82%', once: true }
         });
       });
+      gsap.utils.toArray('.service-visual, .brand-image').forEach((el) => {
+        gsap.fromTo(el, { clipPath: 'inset(10% 0 10% 0)', y: 24 }, {
+          clipPath: 'inset(0% 0 0% 0)', y: 0, duration: 1.05, ease: 'power3.out',
+          scrollTrigger: { trigger: el, start: 'top 88%', once: true }
+        });
+      });
+      gsap.utils.toArray('.service-visual img, .brand-image img').forEach((img) => {
+        gsap.fromTo(img, { scale: 1.12 }, {
+          scale: 1, duration: 1.35, ease: 'power2.out',
+          scrollTrigger: { trigger: img, start: 'top 90%', once: true }
+        });
+      });
       gsap.utils.toArray('.service-card').forEach((el, i) => {
         gsap.fromTo(el, { y: 36, opacity: 0 }, {
           y: 0, opacity: 1, duration: .75, delay: i * .08, ease: 'power3.out',
