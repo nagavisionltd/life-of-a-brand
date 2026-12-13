@@ -52,7 +52,7 @@ function Wordmark({ light = false }) {
 }
 
 function App() {
-  const [menuOpen, setMenuOpen] = useState(false);
+  const [menuOpen, setMenuOpen] = useState(false);\n  const [score, setScore] = useState(0);
   const heroRef = useRef(null);
   const titleRef = useRef(null);
 
@@ -65,7 +65,7 @@ function App() {
       gsap.fromTo('.hero-copy, .hero-actions, .hero-art', { y: 28, opacity: 0 }, { y: 0, opacity: 1, duration: .85, stagger: .14, ease: 'power3.out', delay: .65 });
       gsap.to('.orbit-one', { rotation: 360, duration: 36, repeat: -1, ease: 'none' });
       gsap.to('.orbit-two', { rotation: -360, duration: 48, repeat: -1, ease: 'none' });
-      gsap.utils.toArray('.reveal').forEach((el) => {
+      const worlds = gsap.utils.toArray('.world');\n      if (worlds.length && window.matchMedia('(min-width: 901px)').matches) {\n        gsap.fromTo(worlds, { xPercent: 100 }, { xPercent: 0, ease: 'none', stagger: 0, scrollTrigger: { trigger: '.service-worlds', start: 'top top', end: () => '+=' + window.innerWidth * (worlds.length - 1), scrub: 1, pin: true, anticipatePin: 1, invalidateOnRefresh: true } });\n        worlds.forEach((panel, i) => { gsap.fromTo(panel.querySelector('.world-copy'), { y: 70, opacity: 0 }, { y: 0, opacity: 1, duration: 1, scrollTrigger: { trigger: panel, containerAnimation: gsap.getById('world-rail'), start: 'left center' } }); });\n      }\n      gsap.utils.toArray('.world').forEach((el) => { gsap.fromTo(el.querySelector('.world-art, .world-brand-art, .commerce-art, .apps-art, .games-art'), { scale: .88, rotate: -3 }, { scale: 1, rotate: 0, duration: 1.1, ease: 'power3.out', scrollTrigger: { trigger: el, start: 'top 70%', once: true } }); });\n      gsap.utils.toArray('.reveal').forEach((el) => {
         gsap.fromTo(el, { y: 42, opacity: 0 }, {
           y: 0, opacity: 1, duration: .85, ease: 'power3.out',
           scrollTrigger: { trigger: el, start: 'top 86%', once: true }
@@ -178,20 +178,55 @@ function App() {
           <h2>From first spark<br/>to <span>what's next.</span></h2>
           <p>Good ideas deserve more than a good-looking launch. We connect the brand, the experience and the technology to help your business move.</p>
         </div>
-        <div className="service-grid">
-          {services.map((service) => {
-            const Icon = service.icon;
-            return <article className={`service-card service-${service.tone} ${service.featured ? 'service-featured' : ''}`} key={service.number}>
-              <div className="service-top"><span>{service.number} / 04</span><Icon size={23} strokeWidth={1.7}/></div>
-              <div className="service-content">
-                <span className="service-tag">{service.tag}</span>
-                <h3>{service.title.split('\n').map((line, i) => <span key={i}>{line}</span>)}</h3>
-                <p>{service.copy}</p>
+        <div className="worlds-intro"><span>FOUR WAYS TO MOVE A BRAND FORWARD</span><p>Different challenges. Different creative worlds. One connected ambition.</p></div>
+        <div className="service-worlds" aria-label="Our services">
+          <article className="world world-brand" data-world="01">
+            <div className="world-meta"><span>01 / BRANDING</span><span>MAKE YOUR MARK ↗</span></div>
+            <div className="world-brand-art" aria-hidden="true">
+              <div className="brand-art-ring ring-a"></div><div className="brand-art-ring ring-b"></div>
+              <div className="brand-art-orb"></div><div className="brand-art-word">FORM<span>®</span></div>
+              <div className="brand-art-label label-a">STRATEGY</div><div className="brand-art-label label-b">IDENTITY</div>
+              <div className="brand-art-label label-c">VOICE</div><div className="brand-art-swatch swatch-a"></div><div className="brand-art-swatch swatch-b"></div><div className="brand-art-swatch swatch-c"></div>
+            </div>
+            <div className="world-copy"><span className="world-kicker">A DISTINCTIVE POINT OF VIEW</span><h3>Be impossible<br/><em>to mistake.</em></h3><p>Build a brand with a pulse: clear positioning, a recognisable identity and a story people want to be part of.</p><a href="#contact">Shape your identity <ArrowUpRight size={18}/></a></div>
+            <div className="world-foot"><span>POSITIONING · IDENTITY · STORY</span><span>01 — 04</span></div>
+          </article>
+          <article className="world world-commerce">
+            <div className="world-meta"><span>02 / WEBSITES & E-COMMERCE</span><span>BUILT TO CONVERT ↗</span></div>
+            <div className="commerce-art" aria-hidden="true">
+              <div className="commerce-window">
+                <div className="commerce-window-bar"><i></i><i></i><i></i><span>YOURBRAND.STORE</span><b>MENU ☰</b></div>
+                <div className="commerce-window-body"><div className="commerce-window-copy"><small>THE NEW COLLECTION</small><strong>MADE<br/>TO MOVE.</strong><span>Discover the pieces made for your everyday.</span><b>SHOP THE EDIT ↗</b></div><div className="commerce-product product-one"><div className="product-object"></div><small>01 / THE EVERYDAY</small></div><div className="commerce-product product-two"><div className="product-object"></div><small>02 / THE FORM</small></div></div>
+                <div className="commerce-window-footer"><span>FREE DELIVERY OVER £75</span><span>DESIGNED FOR YOUR NEXT SALE</span></div>
               </div>
-              <ul>{service.items.map(item => <li key={item}><Check size={14}/>{item}</li>)}</ul>
-              <a href={service.featured ? '#ecommerce' : '#contact'} className="service-link" aria-label={`Explore ${service.title.replace('\n', ' ')}`}><ArrowUpRight size={21}/></a>
-            </article>;
-          })}
+              <div className="commerce-phone"><div className="phone-speaker"></div><div className="phone-product"></div><b>THE DROP.</b><small>NEW IN / 2026</small><span>ADD TO BAG +</span></div>
+              <div className="commerce-orbit">SELL<br/>MORE<span>✳</span></div>
+            </div>
+            <div className="world-copy"><span className="world-kicker">THE DIGITAL SHOPFRONT</span><h3>Make every<br/><em>click count.</em></h3><p>Beautifully considered websites and online stores, backed by product listings, payments, fulfilment and ongoing ecommerce support.</p><a href="#ecommerce">Explore e-commerce <ArrowUpRight size={18}/></a></div>
+            <div className="world-foot"><span>DESIGN · DEVELOPMENT · GROWTH</span><span>02 — 04</span></div>
+          </article>
+          <article className="world world-apps">
+            <div className="world-meta"><span>03 / APPS & DIGITAL PRODUCTS</span><span>MAKE USEFUL THINGS ↗</span></div>
+            <div className="apps-art" aria-hidden="true">
+              <div className="app-orbit app-orbit-one"></div><div className="app-orbit app-orbit-two"></div>
+              <div className="app-device app-device-back"><div className="app-ui-top"></div><div className="app-ui-chart"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div className="app-ui-lines"></div></div>
+              <div className="app-device app-device-front"><div className="app-notch"></div><div className="app-avatar">YOU.</div><small>YOUR DAY, IN FOCUS</small><strong>Make room<br/>for more.</strong><div className="app-task task-one">✓ Your next big idea</div><div className="app-task task-two">↗ A little progress</div><div className="app-action">LET'S GO <ArrowUpRight size={13}/></div></div>
+              <div className="app-floating-tag">IDEA → INTERFACE → IMPACT</div>
+            </div>
+            <div className="world-copy"><span className="world-kicker">FROM IDEA TO EVERYDAY</span><h3>Put good ideas<br/><em>to work.</em></h3><p>Digital products that solve real problems. From web platforms and portals to mobile experiences and practical tools.</p><a href="#contact">Build your product <ArrowUpRight size={18}/></a></div>
+            <div className="world-foot"><span>PRODUCT THINKING · UX · TECHNOLOGY</span><span>03 — 04</span></div>
+          </article>
+          <article className="world world-games">
+            <div className="world-meta"><span>04 / PROMOTIONAL GAMES</span><span>PLAY WITH PURPOSE ↗</span></div>
+            <div className="games-art" aria-hidden="true">
+              <div className="game-grid"></div><div className="game-sun"></div><div className="game-star">✳</div>
+              <div className="game-token token-one">★</div><div className="game-token token-two">+</div><div className="game-token token-three">↗</div>
+              <div className="game-screen"><div className="game-screen-top"><span>BRAND QUEST</span><b>LEVEL 01</b></div><div className="game-screen-title">PLAY<br/>TO WIN<span>!</span></div><div className="game-progress"><i></i></div><div className="game-screen-bottom"><span>COLLECT. COMPETE. CONNECT.</span><b>✳</b></div></div>
+              <div className="game-score">SCORE <b>000{score}</b></div>
+            </div>
+            <div className="world-copy"><span className="world-kicker">TURN AUDIENCES INTO PLAYERS</span><h3>Give them a<br/><em>reason to play.</em></h3><p>Branded mini-games, competitions and reward experiences that make campaigns more engaging — and more memorable.</p><button className="game-play" onClick={() => setScore(v => v + 1)}>PLAY A QUICK ROUND <ArrowUpRight size={17}/></button></div>
+            <div className="world-foot"><span>GAMES · REWARDS · ENGAGEMENT</span><span>04 — 04</span></div>
+          </article>
         </div>
       </section>
 
