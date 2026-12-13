@@ -77,3 +77,10 @@
 @media(max-width:900px){.ecom-grid{grid-template-columns:1fr 1fr;gap:4vw}.commerce-scene{height:390px}}
 @media(max-width:680px){.hero-line-art{left:0;right:0;bottom:2%;height:17%;opacity:.35}.ecom-grid{grid-template-columns:1fr}.ecom-visual{min-height:330px;margin:0 -5vw}.commerce-scene{height:340px}.scene-label{left:6vw}.scene-caption{right:6vw}}
 @media(prefers-reduced-motion:reduce){.hero-draw-path{stroke-dashoffset:0}}
+
+.ecom-showcase{min-width:0;display:grid;grid-template-rows:390px auto;align-content:center}
+.ecom-showcase .ecom-visual{min-height:0}
+.ecom-showcase .commerce-scene{height:390px}
+.ecom-showcase .ecom-board{width:91%;margin:-18px 0 0 auto;transform:rotate(1deg)}
+@media(max-width:900px){.ecom-showcase{grid-template-rows:320px auto}.ecom-showcase .commerce-scene{height:320px}.ecom-showcase .ecom-board{width:96%}}
+@media(max-width:680px){.ecom-showcase{grid-template-rows:330px auto;margin:0 -5vw}.ecom-showcase .ecom-visual{margin:0}.ecom-showcase .commerce-scene{height:330px}.ecom-showcase .ecom-board{width:90%;margin:-12px auto 0}}
