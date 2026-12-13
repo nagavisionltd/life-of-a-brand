@@ -1,5 +1,6 @@
 import React, { useEffect, useRef, useState } from 'react';
 import gsap from 'gsap';
+import CommerceScene from './components/CommerceScene.jsx';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import {
   ArrowDownRight, ArrowRight, ArrowUpRight, Asterisk, Check,
@@ -57,6 +58,8 @@ function App() {
 
   useEffect(() => {
     const ctx = gsap.context(() => {
+      gsap.fromTo('.hero-draw-path', { strokeDashoffset: 1200 }, { strokeDashoffset: 0, duration: 2.2, stagger: .25, ease: 'power2.inOut', delay: .35 });
+      gsap.fromTo('.hero-draw-orb, .hero-draw-star', { scale: 0, transformOrigin: 'center' }, { scale: 1, duration: .7, stagger: .2, ease: 'back.out(2)', delay: 1.5 });
       gsap.fromTo('.hero-kicker', { y: 18, opacity: 0 }, { y: 0, opacity: 1, duration: .7, ease: 'power3.out', delay: .15 });
       gsap.fromTo(titleRef.current?.children || [], { yPercent: 110, rotate: 2 }, { yPercent: 0, rotate: 0, duration: 1, stagger: .12, ease: 'power4.out', delay: .25 });
       gsap.fromTo('.hero-copy, .hero-actions, .hero-art', { y: 28, opacity: 0 }, { y: 0, opacity: 1, duration: .85, stagger: .14, ease: 'power3.out', delay: .65 });
@@ -66,6 +69,12 @@ function App() {
         gsap.fromTo(el, { y: 42, opacity: 0 }, {
           y: 0, opacity: 1, duration: .85, ease: 'power3.out',
           scrollTrigger: { trigger: el, start: 'top 86%', once: true }
+        });
+      });
+      gsap.utils.toArray('.ecom-visual').forEach((el) => {
+        gsap.fromTo(el, { y: 65, rotate: 2, opacity: 0 }, {
+          y: 0, rotate: 0, opacity: 1, duration: 1, ease: 'power3.out',
+          scrollTrigger: { trigger: el, start: 'top 82%', once: true }
         });
       });
       gsap.utils.toArray('.service-card').forEach((el, i) => {
@@ -113,6 +122,14 @@ function App() {
               <span className="hero-note">YOUR NEXT CHAPTER<br/>STARTS HERE.</span>
             </div>
           </div>
+        </div>
+        <div className="hero-line-art" aria-hidden="true">
+          <svg viewBox="0 0 900 250" role="presentation">
+            <path className="hero-draw-path" d="M30 180 C145 20 245 20 340 150 S520 260 610 100 S760 10 870 110" />
+            <path className="hero-draw-path hero-draw-path-two" d="M80 220 C230 70 330 80 430 180 S640 260 820 40" />
+            <circle className="hero-draw-orb" cx="610" cy="100" r="22" />
+            <path className="hero-draw-star" d="M760 130 l10 24 24 10 -24 10 -10 24 -10 -24 -24 -10 24 -10z" />
+          </svg>
         </div>
         <div className="hero-art" aria-hidden="true">
           <div className="art-sun"></div>
@@ -189,7 +206,7 @@ function App() {
             <p>From your first product upload to a fully connected store, we help bring the moving parts together. Clear listings. Smooth checkout. Better customer journeys. Practical support after launch.</p>
             <a className="button button-light" href="#contact">Let's build your store <ArrowUpRight size={17}/></a>
           </div>
-          <div className="ecom-board reveal">
+          <div className="ecom-visual reveal"><CommerceScene /></div><div className="ecom-board reveal">
             <div className="board-top"><span>THE ONLINE SELLING TOOLKIT</span><span>01 — 05</span></div>
             <div className="board-item"><span className="board-num">01</span><div><b>Storefront</b><small>A distinctive shop built around your brand.</small></div><PanelsTopLeft/></div>
             <div className="board-item"><span className="board-num">02</span><div><b>Products & listings</b><small>Product uploads, variants, descriptions and catalogue organisation.</small></div><ShoppingBag/></div>
