@@ -88,6 +88,12 @@ function App() {
           scrollTrigger: { trigger: img, start: 'top 90%', once: true }
         });
       });
+      gsap.utils.toArray('.intro-text p, .section-heading > p, .service-card p, .ecom-copy p, .ceo-copy p, .approach-head > p, .cta-content > p').forEach((el) => {
+        gsap.fromTo(el, { y: 28, opacity: 0, clipPath: 'inset(0 0 100% 0)' }, {
+          y: 0, opacity: 1, clipPath: 'inset(0 0 0% 0)', duration: .9, ease: 'power3.out',
+          scrollTrigger: { trigger: el, start: 'top 88%', once: true }
+        });
+      });
       gsap.utils.toArray('.service-card').forEach((el, i) => {
         gsap.fromTo(el, { y: 36, opacity: 0 }, {
           y: 0, opacity: 1, duration: .75, delay: i * .08, ease: 'power3.out',
