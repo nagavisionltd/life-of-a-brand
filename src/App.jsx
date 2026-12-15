@@ -288,8 +288,8 @@ function App() {
       <section className="approach section-pad" id="approach">
         <div className="eyebrow eyebrow-light reveal"><span>05 / HOW WE MAKE IT HAPPEN</span><span className="eyebrow-line"/></div>
         <div className="approach-head reveal">
-          <h2>Clear thinking.<br/><span>Good making.</span></h2>
-          <p>No smoke and mirrors. Just a considered process that takes you from the big idea to something real, useful and ready to grow.</p>
+          <h2>We’re not just<br/><span>a consultant.</span></h2>
+          <p>We help you see across the whole board.</p>
         </div>
         <div className="steps-grid">
           {steps.map(([num, title, copy]) => <div className="step reveal" key={num}>
