@@ -45,8 +45,7 @@ const steps = [
 
 function Wordmark({ light = false }) {
   return <a className={`wordmark ${light ? 'wordmark-light' : ''}`} href="#top" aria-label="L.O.A.B. home">
-    <span className="wordmark-life">L.O.A.</span>
-    <span className="wordmark-brand">B<span className="wordmark-dot">.</span></span>
+    <span className="wordmark-full">L.O.A.<span className="wordmark-dot">B.</span></span>
   </a>;
 }
 
