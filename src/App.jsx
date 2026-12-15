@@ -37,10 +37,10 @@ const services = [
 ];
 
 const steps = [
-  ['01', 'Discover', 'We get under the skin of your ambition, audience and opportunity.'],
-  ['02', 'Define', 'We find the sharpest story, strongest proposition and clearest direction.'],
-  ['03', 'Create', 'Strategy becomes identity. Ideas become experiences.'],
-  ['04', 'Grow', 'We launch, learn and keep making things work harder.']
+  ['01', 'Discover'],
+  ['02', 'Define'],
+  ['03', 'Create'],
+  ['04', 'Grow']
 ];
 
 function Wordmark({ light = false }) {
@@ -289,11 +289,11 @@ function App() {
         <div className="eyebrow eyebrow-light reveal"><span>05 / HOW WE MAKE IT HAPPEN</span><span className="eyebrow-line"/></div>
         <div className="approach-head reveal">
           <h2>We’re not just<br/><span>a consultant.</span></h2>
-          <p>We help you see across the whole board.</p>
+          <p>Most founders don’t need another consultant. They need someone who can actually build it. Strategic clarity, creative direction and technology for founders building the future. No beige rectangles. No PDF reports. You leave with brand, product and systems people can see, touch and believe in.</p>
         </div>
         <div className="steps-grid">
-          {steps.map(([num, title, copy]) => <div className="step reveal" key={num}>
-            <span className="step-num">{num}</span><div className="step-icon">✳</div><h3>{title}</h3><p>{copy}</p>
+          {steps.map(([num, title]) => <div className="step reveal" key={num}>
+            <span className="step-num">{num}</span><div className="step-icon">✳</div><h3>{title}</h3>
           </div>)}
         </div>
         <div className="approach-bottom"><span>THOUGHTFUL BY DESIGN. BOLD BY NATURE.</span><span>✳</span></div>
