@@ -124,7 +124,7 @@ function App() {
           <h1 ref={titleRef}>
             <span>Build the</span>
             <span className="headline-second">Brand<span className="headline-comma">.</span></span>
-            <span className="headline-last">Build the <em>CEO.</em></span>
+            <span className="headline-last">and the <em>CEO.</em></span>
           </h1>
           <div className="hero-bottom">
             <p className="hero-copy">We turn ideas into identities, and identities into experiences people remember. For the ambitious, the curious and the ready for what's next.</p>
@@ -277,7 +277,7 @@ function App() {
           </div>
           <div className="ceo-copy reveal">
             <span className="service-tag">THE BRAND & THE PERSON</span>
-            <h2>Build the<br/><em>Brand.</em><br/>Build the CEO.</h2>
+            <h2>Build the<br/><em>Brand.</em><br/>and the CEO.</h2>
             <p className="ceo-lead">Because the people behind a business are part of its brand.</p>
             <p>Your story, point of view and leadership shape how people connect with what you do. We help bring that into focus — creating a brand with a clear voice and a founder presence that feels authentic, confident and recognisable.</p>
             <a className="text-link" href="#contact">Let's shape your next chapter <ArrowUpRight size={17}/></a>
