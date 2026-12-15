@@ -304,7 +304,7 @@ function App() {
         <div className="eyebrow reveal"><span>06 / YOUR MOVE</span><span className="eyebrow-line"/></div>
         <div className="cta-content reveal">
           <span className="service-tag">LET'S MAKE SOMETHING MEANINGFUL</span>
-          <h2>Ready to bring<br/>your brand <em>to life?</em></h2>
+          <h2>Ready to bring<br/>your idea <em>to life?</em></h2>
           <p>Tell us what you're imagining. We'll help you work out what it could become.</p>
           <span className="cta-note">CONTACT DETAILS COMING SOON</span>
         </div>
