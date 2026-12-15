@@ -44,9 +44,9 @@ const steps = [
 ];
 
 function Wordmark({ light = false }) {
-  return <a className={`wordmark ${light ? 'wordmark-light' : ''}`} href="#top" aria-label="Life of a Brand home">
-    <span className="wordmark-life">LIFE OF A</span>
-    <span className="wordmark-brand">BRAND<span className="wordmark-dot">.</span></span>
+  return <a className={`wordmark ${light ? 'wordmark-light' : ''}`} href="#top" aria-label="L.O.A.B. home">
+    <span className="wordmark-life">L.O.A.</span>
+    <span className="wordmark-brand">B<span className="wordmark-dot">.</span></span>
   </a>;
 }
 
@@ -311,7 +311,7 @@ function App() {
         <div className="cta-footer"><Wordmark/><span>BUILD THE BRAND. BUILD THE CEO.</span><a href="#top" aria-label="Back to top"><ArrowUpRight/></a></div>
       </section>
     </main>
-    <footer className="site-footer"><span>© {new Date().getFullYear()} LIFE OF A BRAND</span><span>INDEPENDENT THINKING. CONNECTED CREATIVITY.</span><a href="#top">BACK TO TOP ↑</a></footer>
+    <footer className="site-footer"><span>© {new Date().getFullYear()} L.O.A.B.</span><span>INDEPENDENT THINKING. CONNECTED CREATIVITY.</span><a href="#top">BACK TO TOP ↑</a></footer>
   </div>;
 }
 
