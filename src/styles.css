@@ -319,3 +319,10 @@
  .approach-head>p{font-size:18px}
  .cta-content p{font-size:22px}
 }
+
+
+/* L.O.A.B. wordmark — keep the full name on one line */
+.wordmark{display:inline-flex;flex-direction:row;align-items:baseline;white-space:nowrap;line-height:1;width:max-content;}
+.wordmark-full{display:inline-block;white-space:nowrap;font-family:'Space Grotesk',sans-serif;font-size:24px;font-weight:700;letter-spacing:-.075em;line-height:1;}
+.wordmark-dot{color:var(--orange);}
+@media(max-width:680px){.wordmark-full{font-size:22px}}
