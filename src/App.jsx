@@ -288,7 +288,7 @@ function App() {
       <section className="approach section-pad" id="approach">
         <div className="eyebrow eyebrow-light reveal"><span>05 / HOW WE MAKE IT HAPPEN</span><span className="eyebrow-line"/></div>
         <div className="approach-head reveal">
-          <h2>We’re not just<br/><span>a consultant.</span></h2>
+          <h2>You don’t need another<br/><span>consultant.</span></h2>
           <p>Most founders don’t need another consultant. They need someone who can actually build it. Strategic clarity, creative direction and technology for founders building the future. No beige rectangles. No PDF reports. You leave with brand, product and systems people can see, touch and believe in.</p>
         </div>
         <div className="steps-grid">
