@@ -258,3 +258,32 @@
  .cta-orbit{width:210px;height:210px;right:-12%;top:30%}
 }
 @media(prefers-reduced-motion:reduce){.brand-image img,.service-visual img{transition:none}}
+
+
+/* Readability refinement — larger editorial body copy */
+.hero-copy{font-size:16px;line-height:1.75}
+.intro-lead{font-size:26px}
+.intro-text p:not(.intro-lead){font-size:16px;line-height:1.8}
+.section-heading>p{font-size:16px;line-height:1.8}
+.service-card p{font-size:15px;line-height:1.75}
+.ecom-lead{font-size:24px;line-height:1.4}
+.ecom-copy>p:not(.ecom-lead){font-size:15px;line-height:1.85}
+.ceo-lead{font-size:23px;line-height:1.4}
+.ceo-copy>p:not(.ceo-lead){font-size:15px;line-height:1.85}
+.approach-head>p{font-size:15px;line-height:1.85}
+.step p{font-size:14px;line-height:1.8}
+.cta-content p{font-size:19px;line-height:1.6}
+@media(max-width:680px){
+ .hero-copy{font-size:15px}
+ .intro-lead{font-size:23px}
+ .intro-text p:not(.intro-lead){font-size:15px}
+ .section-heading>p{font-size:15px}
+ .service-card p{font-size:15px}
+ .ecom-lead{font-size:21px}
+ .ecom-copy>p:not(.ecom-lead){font-size:15px}
+ .ceo-lead{font-size:21px}
+ .ceo-copy>p:not(.ceo-lead){font-size:15px}
+ .approach-head>p{font-size:15px}
+ .step p{font-size:13px}
+ .cta-content p{font-size:17px}
+}
